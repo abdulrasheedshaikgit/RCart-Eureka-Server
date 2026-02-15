@@ -1,3 +1,8 @@
 spring:
   application:
-    name: RCart-Eureka-Server
+    name: rCart-eureka-server
+server:
+  port: 8761
+eureka:
+  client:
+    register-with-eureka: false
